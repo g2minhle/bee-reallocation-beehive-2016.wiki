@@ -20,13 +20,13 @@ cd ~/work/src/github.com/kandoo/beehive
 ```
 
 The script to run cluster of the beehive is at:
-	``` 
-	~/work/src/github.com/kandoo/beehive/bee-reallocation-beehive-2016/beehive.py
-	```
+``` 
+~/work/src/github.com/kandoo/beehive/bee-reallocation-beehive-2016/beehive.py
+```
 
 Beehive project will be at:
-	```
-	~/work/src/github.com/kandoo/beehive
-	```
+```
+~/work/src/github.com/kandoo/beehive
+```
 	
 Mininet will be at the current folder of installation	
