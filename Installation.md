@@ -17,6 +17,7 @@ source ~/.bashrc
 mkdir ~/work
 go get github.com/kandoo/beehive
 cd ~/work/src/github.com/kandoo/beehive
+git clone https://github.com/g2minhle/bee-reallocation-beehive-2016
 ```
 
 The script to run cluster of the beehive is at:
