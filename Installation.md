@@ -16,13 +16,13 @@ echo "export GOPATH=$HOME/work" >> ~/.bashrc
 source ~/.bashrc
 mkdir ~/work
 go get github.com/kandoo/beehive
-cd ~/work/src/github.com/kandoo/beehive
+cd ~/
 git clone https://github.com/g2minhle/bee-reallocation-beehive-2016
 ```
 
 The script to run cluster of the beehive is at:
 ``` 
-~/work/src/github.com/kandoo/beehive/bee-reallocation-beehive-2016/beehive.py
+~bee-reallocation-beehive-2016/
 ```
 
 Beehive project will be at:
@@ -31,3 +31,5 @@ Beehive project will be at:
 ```
 	
 Mininet will be at the current folder of installation	
+
+Any changes to Beehive please make a folder at put at ./, the use folder name as the Method when run the script. The script copies everything into Beehive folder.
